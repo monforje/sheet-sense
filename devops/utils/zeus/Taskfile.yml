@@ -1,0 +1,28 @@
+version: '3.53.1'
+
+vars:
+  ZEUS: 'docker compose --progress quiet run --rm --no-deps --user "$(id -u):$(id -g)" zeus'
+  MIGRATIONS: file://migrations/postgres
+  DATABASE: 'postgres://$POSTGRES_USER@postgres:5432/$POSTGRES_DB?sslmode=disable'
+
+tasks:
+  zeus:
+    desc: Запустить Zeus с аргументами после --
+    silent: true
+    cmd: '{{.ZEUS}} {{.CLI_ARGS}}'
+
+  db-migrate-new:
+    desc: Создать миграцию PostgreSQL
+    cmd: '{{.ZEUS}} migrate new --dir {{.MIGRATIONS}} {{.CLI_ARGS}}'
+
+  db-migrate-hash:
+    desc: Пересчитать контрольные суммы после правки SQL
+    cmd: '{{.ZEUS}} migrate hash --dir {{.MIGRATIONS}}'
+
+  db-migrate-status:
+    desc: Показать состояние миграций PostgreSQL
+    cmd: '{{.ZEUS}} migrate status --dir {{.MIGRATIONS}} --url "{{.DATABASE}}"'
+
+  db-migrate-up:
+    desc: Применить миграции PostgreSQL
+    cmd: '{{.ZEUS}} migrate apply --dir {{.MIGRATIONS}} --url "{{.DATABASE}}" {{.CLI_ARGS}}'

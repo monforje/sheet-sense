@@ -1,0 +1,12 @@
+version: '3.53.1'
+
+tasks:
+  uv:
+    desc: Запустить uv в контейнере
+    silent: true
+    cmd: '{{.RUN}} python uv {{.CLI_ARGS}}'
+
+  python:
+    desc: Запустить Python через uv
+    silent: true
+    cmd: '{{.RUN}} python uv run python {{.CLI_ARGS}}'

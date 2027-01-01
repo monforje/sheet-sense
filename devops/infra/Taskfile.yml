@@ -1,0 +1,6 @@
+version: '3.53.1'
+
+tasks:
+  up:
+    desc: Запустить PostgreSQL, Redis и MongoDB и дождаться готовности
+    cmd: docker compose up --wait --wait-timeout 120 postgres redis mongo

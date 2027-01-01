@@ -1,0 +1,48 @@
+version: '3.53.1'
+
+env:
+  COMPOSE_FILE: '{{.ROOT_DIR}}/compose.yaml:{{.ROOT_DIR}}/devops/infra/compose.yaml:{{.ROOT_DIR}}/devops/utils/compose.yaml'
+
+includes:
+  infra: ./infra
+  lang:
+    taskfile: ./lang
+    flatten: true
+  zeus:
+    taskfile: ./utils/zeus
+    flatten: true
+
+tasks:
+  start:
+    internal: true
+    dir: '{{.ROOT_DIR}}'
+    cmds:
+      - cmd: docker compose up --build --wait app
+        if: test -d app
+      - cmd: echo 'Инфраструктура готова. Каталога app/ пока нет, сборка приложения пропущена.'
+        if: test ! -d app
+        silent: true
+
+  app:
+    desc: Выполнить команду в локальном образе приложения
+    dir: '{{.ROOT_DIR}}'
+    preconditions:
+      - sh: test -d app
+        msg: Каталог app/ пока отсутствует. Для скриптов используй задачи из devops/lang/.
+      - sh: 'test -n {{.CLI_ARGS | shellQuote}}'
+        msg: Укажи команду после task app --
+    cmd: >-
+      APP_STAGE=local docker compose run --rm --no-deps --build
+      --user "$(id -u):$(id -g)" --volume "$PWD/app:/app" app {{.CLI_ARGS}}
+
+  ps:
+    desc: Показать состояние сервисов
+    cmd: docker compose --profile app ps --all
+
+  down:
+    desc: Остановить стенд и сохранить данные
+    cmd: docker compose --profile app down
+
+  check:
+    desc: Проверить конфигурацию Compose
+    cmd: docker compose --profile "*" config --quiet

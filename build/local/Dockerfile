@@ -1,0 +1,6 @@
+ARG APP_LOCAL_IMAGE=alpine
+FROM ${APP_LOCAL_IMAGE}
+WORKDIR /app
+COPY --chown=1000:1000 app/ ./
+USER 1000:1000
+CMD ["./start"]

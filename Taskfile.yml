@@ -1,0 +1,25 @@
+version: '3.53.1'
+
+dotenv:
+  - .env
+  - .env.example
+  - devops/versions.env
+  - devops/infra/env/postgres.env
+  - devops/infra/env/redis.env
+  - devops/infra/env/mongodb.env
+
+includes:
+  devops:
+    taskfile: ./devops
+    flatten: true
+
+tasks:
+  default:
+    silent: true
+    cmd: task --list
+
+  deploy:
+    desc: Поднять инфраструктуру и запустить приложение, если оно есть
+    cmds:
+      - task: infra:up
+      - task: start

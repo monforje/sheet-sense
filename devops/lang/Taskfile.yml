@@ -1,0 +1,17 @@
+version: '3.53.1'
+
+vars:
+  RUN: >-
+    docker compose --progress quiet run --rm --no-deps
+    --user "$(id -u):$(id -g)" --workdir /work/{{.DIR | default "." | shellQuote}}
+
+includes:
+  python:
+    taskfile: ./python
+    flatten: true
+  node:
+    taskfile: ./node
+    flatten: true
+  rust:
+    taskfile: ./rust
+    flatten: true

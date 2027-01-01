@@ -1,0 +1,11 @@
+/.cache/
+/.task/
+/dist/
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+node_modules/
+.pnpm-store/
+target/

@@ -1,0 +1,17 @@
+version: '3.53.1'
+
+tasks:
+  node:
+    desc: Запустить Node.js
+    silent: true
+    cmd: '{{.RUN}} node node {{.CLI_ARGS}}'
+
+  pnpm:
+    desc: Запустить pnpm через Corepack
+    silent: true
+    cmd: '{{.RUN}} node corepack "pnpm@$PNPM_VERSION" {{.CLI_ARGS}}'
+
+  npm:
+    desc: Запустить npm
+    silent: true
+    cmd: '{{.RUN}} node npm {{.CLI_ARGS}}'

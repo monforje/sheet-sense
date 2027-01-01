@@ -1,0 +1,39 @@
+x-tool: &tool
+  profiles: [tools]
+  working_dir: /work
+  volumes:
+    - .:/work
+
+services:
+  python:
+    <<: *tool
+    image: ghcr.io/astral-sh/uv:${UV_VERSION:?}-python${PYTHON_VERSION:?}
+    environment:
+      HOME: /work/.cache/home
+      UV_CACHE_DIR: /work/.cache/uv
+      UV_TOOL_BIN_DIR: /work/.cache/home/.local/bin
+      PYTHONDONTWRITEBYTECODE: "1"
+
+  node:
+    <<: *tool
+    image: node:${NODE_VERSION:?}
+    environment:
+      HOME: /work/.cache/home
+      COREPACK_HOME: /work/.cache/corepack
+      COREPACK_DEFAULT_TO_LATEST: "0"
+      COREPACK_ENABLE_DOWNLOAD_PROMPT: "0"
+      PNPM_HOME: /work/.cache/pnpm
+      npm_config_cache: /work/.cache/npm
+
+  rust:
+    <<: *tool
+    image: rust:${RUST_VERSION:?}
+    environment:
+      HOME: /work/.cache/home
+      CARGO_HOME: /work/.cache/cargo
+
+  zeus:
+    <<: *tool
+    image: ${ZEUS_IMAGE:?}:${ZEUS_VERSION:?}
+    environment:
+      PGPASSWORD: ${POSTGRES_PASSWORD:?}

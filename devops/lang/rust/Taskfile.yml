@@ -1,0 +1,12 @@
+version: '3.53.1'
+
+tasks:
+  cargo:
+    desc: Запустить Cargo
+    silent: true
+    cmd: '{{.RUN}} rust cargo {{.CLI_ARGS}}'
+
+  rustc:
+    desc: Запустить компилятор Rust
+    silent: true
+    cmd: '{{.RUN}} rust rustc {{.CLI_ARGS}}'

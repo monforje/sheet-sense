@@ -1,0 +1,11 @@
+*
+!app/
+!app/**
+**/.env
+**/.env.*
+**/.git
+**/.cache
+**/.venv
+**/__pycache__
+**/node_modules
+**/target
