@@ -23,19 +23,19 @@ Sheet Sense — модуль распознавания ведомостей о�
 | `task down` | Остановит стенд. Данные останутся в томах Docker. |
 | `task check` | Проверит конфигурацию Compose. |
 
-Настройки баз лежат в [devops/infra/env/](devops/infra/env/), версии образов и инструментов — в [devops/versions.env](devops/versions.env). Свои значения задай в корневом `.env` по [примеру](.env.example). Порты баз доступны на `127.0.0.1`. PostgreSQL и MongoDB создают пользователей при первом запуске с пустыми томами.
+Настройки баз лежат в [devops/local/infra/env/](devops/local/infra/env/), версии образов и инструментов — в [devops/local/versions.env](devops/local/versions.env). Свои значения задай в корневом `.env` по [примеру](.env.example). Порты баз доступны на `127.0.0.1`. PostgreSQL и MongoDB создают пользователей при первом запуске с пустыми томами.
 
 ## Приложение и скрипты
 
-Корневой [compose.yaml](compose.yaml) описывает приложение. Пока кода в `app/` нет, `task deploy` поднимает только [инфраструктуру](devops/infra/compose.yaml).
+Корневой [compose.yaml](compose.yaml) описывает приложение. Пока кода в `app/` нет, `task deploy` поднимает только [инфраструктуру](devops/local/infra/compose.yaml).
 
-- `APP_STAGE` выбирает [local](build/local/Dockerfile) или [production](build/production/Dockerfile). Пока оба Dockerfile копируют содержимое `app/` в образ. Команда запуска `APP_COMMAND` по умолчанию равна `./start`.
+- `APP_STAGE` выбирает [local](build/local/Dockerfile) или [prod](build/prod/Dockerfile). Пока оба Dockerfile копируют содержимое `app/` в образ. Команда запуска `APP_COMMAND` по умолчанию равна `./start`.
 - `task app -- <команда>` использует локальный образ и подключает `app/` для работы с кодом.
-- [Утилиты](devops/utils/compose.yaml) можно запускать без стенда. Для скриптов доступны `task uv`, `task python`, `task node`, `task pnpm`, `task cargo` и `task rustc`. Аргументы передавай после `--`, например `task uv -- --version`. Рабочий каталог задаётся через `DIR` относительно корня.
+- [Утилиты](devops/local/utils/compose.yaml) можно запускать без стенда. Для скриптов доступны `task uv`, `task python`, `task node`, `task pnpm`, `task cargo` и `task rustc`. Аргументы передавай после `--`, например `task uv -- --version`. Рабочий каталог задаётся через `DIR` относительно корня.
 
 ## Миграции PostgreSQL
 
-[Zeus](devops/utils/zeus/Taskfile.yml) доступен через `task zeus -- <команда>`. Миграции применяются отдельно от запуска стенда.
+[Zeus](devops/local/utils/zeus/Taskfile.yml) доступен через `task zeus -- <команда>`. Миграции применяются отдельно от запуска стенда.
 
 1. Создай файл командой `task db-migrate-new -- <имя>` и заполни SQL в `migrations/postgres/`.
 2. Пересчитай контрольные суммы командой `task db-migrate-hash`.

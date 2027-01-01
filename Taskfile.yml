@@ -3,14 +3,14 @@ version: '3.53.1'
 dotenv:
   - .env
   - .env.example
-  - devops/versions.env
-  - devops/infra/env/postgres.env
-  - devops/infra/env/redis.env
-  - devops/infra/env/mongodb.env
+  - devops/local/versions.env
+  - devops/local/infra/env/postgres.env
+  - devops/local/infra/env/redis.env
+  - devops/local/infra/env/mongodb.env
 
 includes:
   devops:
-    taskfile: ./devops
+    taskfile: ./devops/local
     flatten: true
 
 tasks:

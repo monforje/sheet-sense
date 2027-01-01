@@ -6,7 +6,7 @@ services:
     build:
       context: .
       dockerfile: build/${APP_STAGE:-local}/Dockerfile
-      args: [APP_LOCAL_IMAGE, APP_PRODUCTION_IMAGE]
+      args: [APP_LOCAL_IMAGE, APP_PROD_IMAGE]
     command: ${APP_COMMAND:-./start}
     environment:
       - POSTGRES_HOST=postgres

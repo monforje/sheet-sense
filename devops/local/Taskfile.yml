@@ -1,7 +1,7 @@
 version: '3.53.1'
 
 env:
-  COMPOSE_FILE: '{{.ROOT_DIR}}/compose.yaml:{{.ROOT_DIR}}/devops/infra/compose.yaml:{{.ROOT_DIR}}/devops/utils/compose.yaml'
+  COMPOSE_FILE: '{{.ROOT_DIR}}/compose.yaml:{{.ROOT_DIR}}/devops/local/infra/compose.yaml:{{.ROOT_DIR}}/devops/local/utils/compose.yaml'
 
 includes:
   infra: ./infra
@@ -28,7 +28,7 @@ tasks:
     dir: '{{.ROOT_DIR}}'
     preconditions:
       - sh: test -d app
-        msg: Каталог app/ пока отсутствует. Для скриптов используй задачи из devops/lang/.
+        msg: Каталог app/ пока отсутствует. Для скриптов используй задачи из devops/local/lang/.
       - sh: 'test -n {{.CLI_ARGS | shellQuote}}'
         msg: Укажи команду после task app --
     cmd: >-

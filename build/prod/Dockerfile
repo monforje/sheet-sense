@@ -1,0 +1,6 @@
+ARG APP_PROD_IMAGE=alpine
+FROM ${APP_PROD_IMAGE}
+WORKDIR /app
+COPY app/ ./
+USER 10001:10001
+CMD ["./start"]

@@ -1,6 +1,6 @@
 version: '3.53.1'
 
-dotenv: ['../../../../devops/versions.env']
+dotenv: ['../../../../devops/local/versions.env']
 
 vars:
   RENDER: 'docker compose --progress quiet run --rm --build --user "$(id -u):$(id -g)" render'

@@ -5,11 +5,11 @@
 ## Организация работы
 
 - Веди проектирование и разработку в ветке `dev`.
-- Оставляй в корневом [Taskfile.yml](Taskfile.yml) настройки окружения, импорты, список задач и сборку шагов `deploy`. Общие команды подключай через [devops/Taskfile.yml](devops/Taskfile.yml).
+- Оставляй в корневом [Taskfile.yml](Taskfile.yml) настройки окружения, импорты, список задач и сборку шагов `deploy`. Общие команды подключай через [devops/local/Taskfile.yml](devops/local/Taskfile.yml).
 - Размещай `utils/` в каталоге с исходными данными. Храни там скрипты и локальный `Taskfile.yml`. Запускай эти задачи из их каталога без подключения к корневому Taskfile. Путь к результату выбирай по задаче.
-- Описывай приложение в [compose.yaml](compose.yaml). Инструменты разработки добавляй в [локальную сборку](build/local/Dockerfile), зависимости для запуска — в [production](build/production/Dockerfile). Команды приложения выполняй через `task app -- <команда>`.
-- Запускай скрипты через [языковые задачи](devops/lang/Taskfile.yml) и [контейнеры утилит](devops/utils/compose.yaml). Для Node.js предпочитай pnpm. Общие инструменты проекта храни в `devops/utils/`, например [Zeus](devops/utils/zeus/Taskfile.yml).
-- Для [инфраструктуры](devops/infra/compose.yaml) веди отдельный файл настроек каждого сервиса в [env/](devops/infra/env/). Фиксируй версии в [versions.env](devops/versions.env), личные настройки — в корневом `.env`. Сохраняй единый запуск через `task deploy`.
+- Описывай приложение в [compose.yaml](compose.yaml). Инструменты разработки добавляй в [локальную сборку](build/local/Dockerfile), зависимости для запуска — в [prod](build/prod/Dockerfile). Команды приложения выполняй через `task app -- <команда>`.
+- Запускай скрипты через [языковые задачи](devops/local/lang/Taskfile.yml) и [контейнеры утилит](devops/local/utils/compose.yaml). Для Node.js предпочитай pnpm. Общие инструменты проекта храни в `devops/local/utils/`, например [Zeus](devops/local/utils/zeus/Taskfile.yml).
+- Для [инфраструктуры](devops/local/infra/compose.yaml) веди отдельный файл настроек каждого сервиса в [env/](devops/local/infra/env/). Фиксируй версии в [versions.env](devops/local/versions.env), личные настройки — в корневом `.env`. Сохраняй единый запуск через `task deploy`.
 
 ## Документация и схемы
 
