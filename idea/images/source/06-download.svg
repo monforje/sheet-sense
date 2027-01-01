@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1090" height="918" viewBox="0 0 1090 918" role="img" aria-labelledby="title desc" xml:lang="ru">
+  <title id="title">Получение актуального файла</title>
+  <desc id="desc">Бэкенд передаёт срез данных и вид выгрузки в Sheet Sense. Если файл актуален, бэкенд получает его из хранилища. При необходимости Sheet Sense собирает книгу заново, а бэкенд сохраняет и выдаёт новый файл.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.8 L 8.8 5 L 0 8.2 z" fill="#1F2937"/>
+    </marker>
+  <marker id="open" viewBox="0 0 10 10" markerWidth="7" markerHeight="7" refX="9" refY="5" orient="auto">
+      <path d="M 1 1 L 9 5 L 1 9" fill="none" stroke="#1F2937" stroke-width="1.3"/>
+    </marker>
+  </defs>
+  <rect width="1090" height="918" fill="#FFFFFF"/>
+  <line x1="83" x2="83" y1="111" y2="900" stroke="#64748B" stroke-dasharray="6,5" stroke-width="1.4"/>
+  <line x1="292" x2="292" y1="82" y2="900" stroke="#64748B" stroke-dasharray="6,5" stroke-width="1.4"/>
+  <line x1="514" x2="514" y1="82" y2="900" stroke="#64748B" stroke-dasharray="6,5" stroke-width="1.4"/>
+  <line x1="758" x2="758" y1="82" y2="900" stroke="#64748B" stroke-dasharray="6,5" stroke-width="1.4"/>
+  <line x1="983" x2="983" y1="82" y2="900" stroke="#64748B" stroke-dasharray="6,5" stroke-width="1.4"/>
+  <rect x="447" y="422" width="611" height="367" fill="none" stroke="#475569" stroke-width="1.25"/>
+  <path d="M447 422 h51 v18 l-10 10 h-41 Z" fill="#F3F4F6" stroke="#475569" stroke-width="1.25"/>
+  <text x="470.0" y="440.2" text-anchor="middle" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#111827">alt</text>
+  <path d="M447 576 H1058" stroke="#64748B" stroke-width="1.2" stroke-dasharray="8,5"/>
+  <path d="M 83.0 144.0 L 285.0 144.0" fill="none" stroke="#1F2937" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <path d="M 299.0 193.0 L 507.0 193.0" fill="none" stroke="#1F2937" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <path d="M 521.0 243.0 L 751.0 243.0" fill="none" stroke="#1F2937" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <path d="M 751.0 292.0 L 521.0 292.0" fill="none" stroke="#1F2937" stroke-width="1.6" stroke-dasharray="5,4" marker-end="url(#open)"/>
+  <path d="M 521.0 343.0 L 976.0 343.0" fill="none" stroke="#1F2937" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <path d="M 976.0 392.0 L 521.0 392.0" fill="none" stroke="#1F2937" stroke-width="1.6" stroke-dasharray="5,4" marker-end="url(#open)"/>
+  <path d="M 521.0 496.0 L 751.0 496.0" fill="none" stroke="#1F2937" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <path d="M 751.0 545.0 L 521.0 545.0" fill="none" stroke="#1F2937" stroke-width="1.6" stroke-dasharray="5,4" marker-end="url(#open)"/>
+  <path d="M 521.0 650.0 L 976.0 650.0" fill="none" stroke="#1F2937" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <path d="M 976.0 699.0 L 521.0 699.0" fill="none" stroke="#1F2937" stroke-width="1.6" stroke-dasharray="5,4" marker-end="url(#open)"/>
+  <path d="M 521.0 748.0 L 751.0 748.0" fill="none" stroke="#1F2937" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <path d="M 507.0 835.0 L 299.0 835.0" fill="none" stroke="#1F2937" stroke-width="1.6" stroke-dasharray="5,4" marker-end="url(#open)"/>
+  <path d="M 285.0 884.0 L 83.0 884.0" fill="none" stroke="#1F2937" stroke-width="1.6" stroke-dasharray="5,4" marker-end="url(#open)"/>
+  <g transform="translate(83,13) scale(1.3)"><circle cx="0.0" cy="10.0" r="8" fill="#FFFFFF" stroke="#111827" stroke-width="1.5"/><line x1="0.0" y1="18.0" x2="0.0" y2="38.0" stroke="#111827" stroke-width="1.5"/><line x1="-12.0" y1="25.0" x2="12.0" y2="25.0" stroke="#111827" stroke-width="1.5"/><line x1="0.0" y1="38.0" x2="-10.0" y2="52.0" stroke="#111827" stroke-width="1.5"/><line x1="0.0" y1="38.0" x2="10.0" y2="52.0" stroke="#111827" stroke-width="1.5"/>
+<text x="0.0" y="70.2" text-anchor="middle" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="12.0" font-weight="700" fill="#111827">Сметчик</text></g>
+  <rect x="215.0" y="24.0" width="154.0" height="58.0" rx="11" fill="#F0F4FF" stroke="#1E3A8A" stroke-width="1.8"/>
+  <text x="292.0" y="59.1" text-anchor="middle" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="17.5" font-weight="600" fill="#111827">Фронтенд</text>
+  <rect x="437.0" y="24.0" width="154.0" height="58.0" rx="11" fill="#F0F4FF" stroke="#1E3A8A" stroke-width="1.8"/>
+  <text x="514.0" y="59.1" text-anchor="middle" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="17.5" font-weight="600" fill="#111827">Бэкенд</text>
+  <rect x="681.0" y="24.0" width="154.0" height="58.0" rx="11" fill="#F0F4FF" stroke="#1E3A8A" stroke-width="1.8"/>
+  <text x="758.0" y="59.1" text-anchor="middle" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="17.5" font-weight="600" fill="#111827">Хранилище</text>
+  <rect x="906.0" y="24.0" width="154.0" height="58.0" rx="11" fill="#F0F4FF" stroke="#1E3A8A" stroke-width="1.8"/>
+  <text x="983.0" y="59.1" text-anchor="middle" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="17.5" font-weight="600" fill="#111827">Sheet Sense</text>
+  <rect x="285.0" y="135.0" width="14.0" height="757.0" rx="2" fill="#FFFFFF" stroke="#334155" stroke-width="1.5"/>
+
+  <rect x="507.0" y="184.0" width="14.0" height="660.0" rx="2" fill="#FFFFFF" stroke="#334155" stroke-width="1.5"/>
+
+  <rect x="751.0" y="235.0" width="14.0" height="66.0" rx="2" fill="#FFFFFF" stroke="#334155" stroke-width="1.5"/>
+
+  <rect x="976.0" y="333.0" width="14.0" height="71.0" rx="2" fill="#FFFFFF" stroke="#334155" stroke-width="1.5"/>
+
+  <rect x="751.0" y="484.0" width="14.0" height="72.0" rx="2" fill="#FFFFFF" stroke="#334155" stroke-width="1.5"/>
+
+  <rect x="976.0" y="637.0" width="14.0" height="78.0" rx="2" fill="#FFFFFF" stroke="#334155" stroke-width="1.5"/>
+
+  <rect x="751.0" y="739.0" width="14.0" height="33.0" rx="2" fill="#FFFFFF" stroke="#334155" stroke-width="1.5"/>
+
+  <rect x="124.0" y="112.3" width="120.0" height="25.4" rx="2" fill="#FFFFFF" fill-opacity="0.96" stroke="#D1D5DB" stroke-width="0.7"/>
+  <text x="184.0" y="130.4" text-anchor="middle" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="15.5" font-weight="500" fill="#111827">Выбрать файл</text>
+  <rect x="318.7" y="161.3" width="168.7" height="25.4" rx="2" fill="#FFFFFF" fill-opacity="0.96" stroke="#D1D5DB" stroke-width="0.7"/>
+  <text x="403.0" y="179.4" text-anchor="middle" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="15.5" font-weight="500" fill="#111827">Запросить выгрузку</text>
+  <rect x="560.3" y="211.3" width="151.3" height="25.4" rx="2" fill="#FFFFFF" fill-opacity="0.96" stroke="#D1D5DB" stroke-width="0.7"/>
+  <text x="636.0" y="229.4" text-anchor="middle" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="15.5" font-weight="500" fill="#111827">Запросить данные</text>
+  <rect x="550.7" y="260.3" width="170.6" height="25.4" rx="2" fill="#FFFFFF" fill-opacity="0.96" stroke="#D1D5DB" stroke-width="0.7"/>
+  <text x="636.0" y="278.4" text-anchor="middle" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="15.5" font-weight="500" fill="#111827">Срез и данные книги</text>
+  <rect x="602.5" y="311.3" width="292.1" height="25.4" rx="2" fill="#FFFFFF" fill-opacity="0.96" stroke="#D1D5DB" stroke-width="0.7"/>
+  <text x="748.5" y="329.4" text-anchor="middle" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="15.5" font-weight="500" fill="#111827">Сверить данные выбранной выгрузки</text>
+  <rect x="672.8" y="360.3" width="151.3" height="25.4" rx="2" fill="#FFFFFF" fill-opacity="0.96" stroke="#D1D5DB" stroke-width="0.7"/>
+  <text x="748.5" y="378.4" text-anchor="middle" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="15.5" font-weight="500" fill="#111827">Результат сверки</text>
+  <rect x="538.0" y="424" width="129.40000000000003" height="24" fill="white"/>
+  <text x="602.7" y="441.2" text-anchor="middle" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="600" fill="#111827">[Файл актуален]</text>
+  <rect x="538.0" y="581" width="211.9000000000001" height="24" fill="white"/>
+  <text x="644.0" y="598.2" text-anchor="middle" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="600" fill="#111827">[Файла нет или он устарел]</text>
+  <rect x="571.6" y="464.3" width="128.7" height="25.4" rx="2" fill="#FFFFFF" fill-opacity="0.96" stroke="#D1D5DB" stroke-width="0.7"/>
+  <text x="636.0" y="482.4" text-anchor="middle" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="15.5" font-weight="500" fill="#111827">Получить файл</text>
+  <rect x="556.6" y="513.3" width="158.8" height="25.4" rx="2" fill="#FFFFFF" fill-opacity="0.96" stroke="#D1D5DB" stroke-width="0.7"/>
+  <text x="636.0" y="531.4" text-anchor="middle" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="15.5" font-weight="500" fill="#111827">Сохранённый XLSX</text>
+  <rect x="605.1" y="618.3" width="286.8" height="25.4" rx="2" fill="#FFFFFF" fill-opacity="0.96" stroke="#D1D5DB" stroke-width="0.7"/>
+  <text x="748.5" y="636.4" text-anchor="middle" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="15.5" font-weight="500" fill="#111827">Собрать выбранный файл из модели</text>
+  <rect x="617.8" y="667.3" width="261.4" height="25.4" rx="2" fill="#FFFFFF" fill-opacity="0.96" stroke="#D1D5DB" stroke-width="0.7"/>
+  <text x="748.5" y="685.4" text-anchor="middle" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="15.5" font-weight="500" fill="#111827">Новый XLSX и результат сборки</text>
+  <rect x="541.0" y="716.3" width="190.1" height="25.4" rx="2" fill="#FFFFFF" fill-opacity="0.96" stroke="#D1D5DB" stroke-width="0.7"/>
+  <text x="636.0" y="734.4" text-anchor="middle" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="15.5" font-weight="500" fill="#111827">Сохранить новый XLSX</text>
+  <rect x="324.5" y="803.3" width="156.9" height="25.4" rx="2" fill="#FFFFFF" fill-opacity="0.96" stroke="#D1D5DB" stroke-width="0.7"/>
+  <text x="403.0" y="821.4" text-anchor="middle" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="15.5" font-weight="500" fill="#111827">XLSX и замечания</text>
+  <rect x="122.0" y="852.3" width="124.0" height="25.4" rx="2" fill="#FFFFFF" fill-opacity="0.96" stroke="#D1D5DB" stroke-width="0.7"/>
+  <text x="184.0" y="870.4" text-anchor="middle" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="15.5" font-weight="500" fill="#111827">Скачать XLSX</text>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="234" viewBox="0 0 1040 234" role="img" aria-labelledby="title desc" xml:lang="ru">
+  <title id="title">Подготовка сметы</title>
+  <desc id="desc">Сметчик передаёт книгу и правки через приложение. Система выдаёт исходный файл и файл сметы. При необходимости сервис ИИ уточняет спорный фрагмент.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.8 L 8.8 5 L 0 8.2 z" fill="#1F2937"/>
+    </marker>
+  </defs>
+  <rect width="1040" height="234" fill="#FFFFFF"/>
+  <path d="M 189.0 88.0 L 430.6 88.0" fill="none" stroke="#1F2937" stroke-width="1.75" marker-end="url(#arrow)"/>
+  <path d="M 430.6 146.0 L 189.0 146.0" fill="none" stroke="#1F2937" stroke-width="1.75" marker-end="url(#arrow)"/>
+  <path d="M 609.4 88.0 L 851.0 88.0" fill="none" stroke="#1F2937" stroke-width="1.75" marker-end="url(#arrow)"/>
+  <path d="M 851.0 146.0 L 609.4 146.0" fill="none" stroke="#1F2937" stroke-width="1.75" marker-end="url(#arrow)"/>
+  <rect x="27.0" y="68.0" width="162.0" height="98.0" rx="2" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.6"/>
+  <text x="108.0" y="123.3" text-anchor="middle" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#111827">Сметчик</text>
+  <circle cx="520.0" cy="117.0" r="94.0" fill="#F8FAFC" stroke="#1E3A8A" stroke-width="2"/>
+  <text x="520.0" y="99.9" text-anchor="middle" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="600" fill="#111827">P0</text>
+<text x="520.0" y="123.7" text-anchor="middle" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="600" fill="#111827">Подготовка</text>
+<text x="520.0" y="147.4" text-anchor="middle" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="600" fill="#111827">сметы</text>
+  <rect x="851.0" y="68.0" width="162.0" height="98.0" rx="2" fill="#F3F4F6" stroke="#1F2937" stroke-width="1.6"/>
+  <text x="932.0" y="123.3" text-anchor="middle" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#111827">Сервис ИИ</text>
+  <rect x="219.9" y="65.0" width="179.8" height="46.0" rx="2" fill="#FFFFFF" fill-opacity="0.96" stroke="#D1D5DB" stroke-width="0.7"/>
+  <text x="309.8" y="83.6" text-anchor="middle" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="500" fill="#111827">Книга XLSX, правки,</text>
+<text x="309.8" y="103.6" text-anchor="middle" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="500" fill="#111827">выбор выгрузки</text>
+  <rect x="232.9" y="123.0" width="153.8" height="46.0" rx="2" fill="#FFFFFF" fill-opacity="0.96" stroke="#D1D5DB" stroke-width="0.7"/>
+  <text x="309.8" y="141.6" text-anchor="middle" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="500" fill="#111827">Состав ВОР</text>
+<text x="309.8" y="161.6" text-anchor="middle" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="500" fill="#111827">и выбранный файл</text>
+  <rect x="647.0" y="65.0" width="166.3" height="46.0" rx="2" fill="#FFFFFF" fill-opacity="0.96" stroke="#D1D5DB" stroke-width="0.7"/>
+  <text x="730.2" y="83.6" text-anchor="middle" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="500" fill="#111827">Спорный фрагмент</text>
+<text x="730.2" y="103.6" text-anchor="middle" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="500" fill="#111827">при необходимости</text>
+  <rect x="681.9" y="133.0" width="96.6" height="26.0" rx="2" fill="#FFFFFF" fill-opacity="0.96" stroke="#D1D5DB" stroke-width="0.7"/>
+  <text x="730.2" y="151.6" text-anchor="middle" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="500" fill="#111827">Уточнение</text>
+</svg>
