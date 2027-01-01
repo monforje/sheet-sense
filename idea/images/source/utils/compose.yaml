@@ -1,0 +1,13 @@
+name: sheet-sense-diagrams
+
+services:
+  render:
+    build:
+      dockerfile_inline: |
+        FROM alpine:${ALPINE_VERSION:?}
+        RUN apk add --no-cache rsvg-convert=${RSVG_VERSION:?} font-liberation=${LIBERATION_VERSION:?}
+    network_mode: none
+    working_dir: /images
+    volumes:
+      - ../..:/images
+    entrypoint: ["sh", "source/utils/render.sh"]

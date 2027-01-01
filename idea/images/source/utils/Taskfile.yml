@@ -1,0 +1,16 @@
+version: '3.53.1'
+
+dotenv: ['../../../../devops/versions.env']
+
+vars:
+  RENDER: 'docker compose --progress quiet run --rm --build --user "$(id -u):$(id -g)" render'
+
+tasks:
+  generate:
+    aliases: [default]
+    desc: Собрать PNG из SVG
+    cmd: '{{.RENDER}} generate'
+
+  check:
+    desc: Проверить актуальность PNG без перезаписи
+    cmd: '{{.RENDER}} check'
